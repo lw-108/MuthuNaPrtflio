@@ -1,0 +1,62 @@
+/* Modern Editorial Monochrome + Vermilion Design Tokens */
+:root,
+html[data-theme='ink'] {
+  --bg: #0a0a09;
+  --bg-elevated: #121210;
+  --bg-panel: #181715;
+  --bg-glass: rgba(16, 16, 14, 0.72);
+  --ink: #f5f2eb;
+  --ink-secondary: #d4cfc4;
+  --ink-muted: #918c81;
+  --ink-dim: #5c5850;
+  --rule: rgba(245, 242, 235, 0.08);
+  --rule-strong: rgba(245, 242, 235, 0.16);
+  --accent: #f0552c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(240, 85, 44, 0.12);
+  --accent-glow: rgba(240, 85, 44, 0.28);
+  --ok: #8ab889;
+  --stack-bg-1: #2f251e;
+  --stack-bg-2: #43392f;
+  --stack-ink: #f8f4ec;
+  --stack-muted: rgba(248, 244, 236, 0.74);
+  --shadow-card: 0 32px 80px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+html[data-theme='paper'] {
+  --bg: #f6f2ea;
+  --bg-elevated: #ede7da;
+  --bg-panel: #ffffff;
+  --bg-glass: rgba(255, 252, 246, 0.78);
+  --ink: #11110f;
+  --ink-secondary: #37342e;
+  --ink-muted: #656056;
+  --ink-dim: #9a9387;
+  --rule: rgba(17, 17, 15, 0.08);
+  --rule-strong: rgba(17, 17, 15, 0.16);
+  --accent: #dd421b;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(221, 66, 27, 0.1);
+  --accent-glow: rgba(221, 66, 27, 0.2);
+  --ok: #2f6b3e;
+  --stack-bg-1: #e4dbcd;
+  --stack-bg-2: #d4c8b6;
+  --stack-ink: #181410;
+  --stack-muted: rgba(24, 20, 16, 0.72);
+  --shadow-card: 0 28px 70px rgba(17, 17, 15, 0.1);
+  color-scheme: light;
+}
+
+:root {
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --max-width: 1380px;
+
+  --text-body: clamp(0.975rem, 0.92rem + 0.25vw, 1.1rem);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}

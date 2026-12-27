@@ -1,11 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="ink">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/src/assets/mb.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muthubalaji M — AI & Robotics Professional | Entrepreneur</title>
-    <meta name="description" content="Muthubalaji M: AI & Robotics Professional, Project Developer, Technical Educator, and Entrepreneur. Founder of U Fill Academy, Aspire Academy, and Salem IoT." />
+    <title>Muthubalaji M — AI &amp; Robotics Professional | Project Developer | Entrepreneur</title>
+    <meta
+      name="description"
+      content="Muthubalaji M: AI & Robotics Professional, Project Developer, Technical Educator, and Entrepreneur. Founder of U Fill Academy, Aspire Academy, and Salem IoT."
+    />
+    <meta property="og:title" content="Muthubalaji M — AI & Robotics Professional | Entrepreneur" />
+    <meta
+      property="og:description"
+      content="Turning Ideas into Innovation. Building Technology for the Future. 5+ years experience, 200+ student projects, 10+ multi-sector projects, and founder of 3 ventures."
+    />
+    <meta property="og:type" content="website" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mb-theme');
+          if (saved === 'paper' || saved === 'ink') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
